@@ -1,0 +1,9 @@
+{
+  "name": "lab0",
+  "version": "1.0.0",
+  "description": "Simple Node.js web server for students",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

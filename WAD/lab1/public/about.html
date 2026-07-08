@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About - My Web Server</title>
+  <style>
+    body { font-family: sans-serif; max-width: 600px; margin: 60px auto; padding: 0 20px; }
+    nav a { margin-right: 16px; text-decoration: none; color: #0066cc; }
+    table { border-collapse: collapse; width: 100%; margin-top: 16px; }
+    th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
+    th { background: #e8ecff; }
+  </style>
+</head>
+<body>
+
+  <h1>About This Server</h1>
+
+  <nav>
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+    <a href="/form">Contact Form</a>
+    <a href="/api/hello">API Test</a>
+  </nav>
+
+  <p>This server was built as a <strong>lab exercise</strong> to understand how HTTP servers work internally.</p>
+
+  <table>
+    <tr><th>Feature</th><th>Detail</th></tr>
+    <tr><td>Language</td><td>JavaScript (Node.js)</td></tr>
+    <tr><td>Framework</td><td>None — uses built-in <code>http</code> module</td></tr>
+    <tr><td>Port</td><td>3000</td></tr>
+    <tr><td>Routes</td><td>/, /about, /form, /api/hello, /submit</td></tr>
+    <tr><td>Methods</td><td>GET and POST</td></tr>
+  </table>
+
+</body>
+</html>
